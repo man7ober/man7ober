@@ -1,8 +1,8 @@
 # Hi, I'm Mayank Nagora. 👋
 
 - 🔭 I’m currently working on <strong>Cloud Computing</strong>
-- 🤖 I’m learning and building side projects in <strong>GenAI</strong>
-- 👯 I’m looking to collaborate on <strong>Social Media</strong>
+- 🤖 I’m learning and building apps using <strong>GenAI</strong>
+- 🧠 I’m passionate about <strong>Technology & Innovation</strong>
 - 🛠️ I enjoy <strong>Breaking and Fixing things</strong>
 - 💬 Ask me about anything related to <strong>IT</strong>
 - 📫 How to reach me: <strong>[man7ober@gmail.com](mailto:man7ober@gmail.com)</strong>
