@@ -3,7 +3,7 @@
 - 🔭 I’m currently working on <strong>Cloud Computing</strong>
 - 🤖 I’m learning and building apps using <strong>GenAI</strong>
 - 🧠 I’m passionate about <strong>Technology & Innovation</strong>
-- 🛠️ I enjoy <strong>Breaking and Fixing things</strong>
+- 🧑‍💻 In my free time, I love practicing <strong>Touch Typing</strong>
 - 💬 Ask me about anything related to <strong>IT</strong>
 - 📫 How to reach me: <strong>[man7ober@gmail.com](mailto:man7ober@gmail.com)</strong>
 - 😄 Pronouns: <strong>He/His</strong>
